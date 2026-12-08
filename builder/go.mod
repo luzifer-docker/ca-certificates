@@ -5,7 +5,7 @@ go 1.27.2
 require (
 	github.com/Luzifer/rconfig/v2 v2.6.3
 	github.com/sirupsen/logrus v1.10.2
-	golang.org/x/crypto v0.59.0
+	golang.org/x/crypto v0.60.0
 )
 
 require (
